@@ -1,0 +1,89 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #d4f902, #00f2fe);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    border:10px solid;
+    border-radius: 30px;
+   
+   
+}
+img{
+    border-radius: 100%;
+    width: 10px;
+    height: 50px;
+    
+}
+
+/* Container Effect */
+body > * {
+    width: 320px;
+}
+
+/* Heading */
+h2 {
+    text-align: center;
+    color: white;
+    margin-bottom: 15px;
+}
+
+/* Labels */
+label {
+    font-size: 20px;
+    color: white;
+    font-weight: bold;
+    margin-top: 10px;
+    display: block;
+    text-align: center;
+}
+
+/* Input Fields */
+input {
+    width: 40%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 12px;
+    border:2px solid;
+    border-radius: 26px;
+    font-size: 16px;
+    outline: none;
+}
+
+/* Button */
+button {
+    width: 40%;
+    padding: 12px;
+    background-color: #ffffff;
+    color: #2196f3;
+    border: none;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #2196f3;
+    color: white;
+}
+
+/* Result */
+#calculated {
+    margin-top: 20px;
+    text-align: center;
+    color: yellow;
+    font-size: 24px;
+    font-weight: bold;
+}
